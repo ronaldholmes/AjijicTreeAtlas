@@ -1,5 +1,5 @@
 // First thing: // starts a comment, that tells the atlas author
-// how this file works for her, to declare and define her atlas.
+// how this file defines her atlas.
 
 // This file should be in a folder named, for example, "AjijicTreeAtlas".
 // It should be named for example MyAtlas Plan.txt .
@@ -11,8 +11,10 @@
 
 // The following line  tells Atlas Builder the name to assign to its output,
 // which is a self-contained html file end-user taps to run.
+// In fact, because our index.html points to "Atlas",
+// the output file name must be Atlas 
 
-Atlas Name: Ajijic Tree Atlas // for example
+Atlas Name: Atlas // for certain
 
 // The following list declares the column names, 
 // Atlas Builder counts the number of names to determine the number of columns,
@@ -21,7 +23,9 @@ Atlas Name: Ajijic Tree Atlas // for example
 Column: 
 Cardon, Ceiba, Chilicote, Cojoton, Encino Magnolia, Encino Roble, Guaje, 
 Guanacaste, Huizache, Maguey, Myrtle, Nolina, Nopal, Papel, 
-Pistacia Mexicana, Quebracho, Rock Fig, Strangler Fig, Tepeguaje
+Pistacia Mexicana, Quebracho, Rock Fig, Strangler Fig, Tepeguaje,
+Morning Glory Tree, Copal bipinnatta, Copal pencillata, Cuachalalate, Mexican Madrona, Mexican tree daisy,
+ Papel fragaroides, Quercus crassifolia, Quercus laurina
 
 // The following list declares the row names, 
 // Atlas Builder counts the number of names to determine the number of rows,
@@ -32,9 +36,9 @@ tree, leaf, bark, display, germ, note1, note2 // for example
 
 // All you have to do to add a column or row, or change the order, is:
 // add a new name, or change the order of the names.
-// Atlas-Builder will henceforth build your atlas to correspond.
+// Atlas-Builder will build your atlas to correspond.
 
-// The following lists tell the Atlas Builder the 
+// The following lists tell the Atlas Builder the subtitle and
 // captions that decorate each cell of your atlas.
 // There's a list for each column, named for that column.
 // The first list item is an optional subtitle 
@@ -43,10 +47,13 @@ tree, leaf, bark, display, germ, note1, note2 // for example
 // that cell's media, if you want it to have one. 
 
 // These lists do not have to be in any particular order.
+// You can change the above Column and Row lists
+// and you don't have to change these to correspond.
+
 // Note: nothing in these lists tells Builder what media
 // occupies each cell of your atlas; that comes later.
 
-Caption:
+Caption:            // must be right here
 
 Cardon:
 subtitle: Pachycereus pecten-aboriginum
@@ -103,7 +110,8 @@ note1: n/a
 
 Huizache:
 subtitle: Vachellia pennatula
-tree:  Huizache -- aka Fern-Leaf Acacia -- is a thorny, small tree or shrub, with a spreading crown, growing 3-10 meters tall.
+tree:  Huizache -- aka Fern-Leaf Acacia -- is a thorny, small tree or shrub, 
+with a spreading crown, growing 3-10 meters tall.
 leaf: bipinnate, fern-like, finely divided leaves.
 bark: n/a
 display: Small, yellow, spherical clusters (puffballs) appearing in the dry season.
@@ -112,17 +120,30 @@ note1: n/a
 
 Maguey:
 subtitle: Agave inaequidens
-tree: Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge. It has a large, open rosette with long, lanceolate green leaves. Prominent marginal teeth and a strong terminal spine.
-leaf: Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge. It has a large, open rosette with long, lanceolate green leaves. Prominent marginal teeth and a strong terminal spine.
+tree: Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge. 
+
+leaf: A large, open rosette with long, lanceolate green leaves,
+prominent marginal teeth and a strong terminal spine.
 bark: n/a
-display: When they flower at the end of their life cycle, they sprout a tall, robust paniculate inflorescence with many rounded, umbel-like flower clusters. The yellow flowers have long stamens and a thick green to reddish peduncle.The flowering structure is widely spaced and tree-like.
+display: When they flower at the end of their life cycle, they sprout a tall, 
+robust paniculate inflorescence with many rounded, umbel-like flower clusters. 
+The yellow flowers have long stamens and a thick green to reddish peduncle.
+The flowering structure is widely spaced and tree-like.
 germ: turning yellow to red
 note1: n/a
 
 Pistacia Mexicana:
 subtitle: pistacho silvestre
-tree: Mexican pistache is characterized by their glossy green pinnate leaves. A medium to large tree (5-15m.) Widely dispersed on the hillsides, with many on the lower slopes of the Tempisque Horse trail. Unfortunately they do not produce edible pistachos.
-leaf: compound pinnate leaf, with 7–15 opposite leaflets, elliptic–oblong. Slightly leathery, glossy green. Rachis reddish to tan. Often growing fan-like from the branch tips. The leaves stay on the trees well into the dry season, providing welcome shade in hot weather. The crushed leaves have a resinous smell.
+tree: Mexican pistache is characterized by their glossy green pinnate leaves. 
+A medium to large tree (5-15m.) Widely dispersed on the hillsides, 
+with many on the lower slopes of the Tempisque Horse trail. 
+Unfortunately they do not produce edible pistachos.
+leaf: compound pinnate leaf, with 7–15 opposite leaflets, elliptic–oblong. 
+Slightly leathery, glossy green. Rachis reddish to tan. 
+Often growing fan-like from the branch tips. 
+The leaves stay on the trees well into the dry season, 
+providing welcome shade in hot weather. 
+The crushed leaves have a resinous smell.
 bark: Dark gray to brown
 display: Cream white flowers become small red to black drupes (pea-sized) on female trees. 
 germ: n/a
@@ -139,10 +160,16 @@ note1: n/a
 
 Nolina:
 subtitle: Nolina longifolia
-tree: Nolina -- aka Bear grass -- is an unusual tree-like plant 3 - 5m tall,  found in the oak forest zone on or near the skyridge at 2000+m. It has a clear trunk, dark fissured bark, with a dense “skirt” of long, narrow, flexible green leaves mixed with brown dead leaves, that form a large terminal rosette.
+tree: Nolina -- aka Bear grass -- is an unusual tree-like plant 3 - 5m tall,  
+found in the oak forest zone on or near the skyridge at 2000+m. 
+It has a clear trunk, dark fissured bark, with a dense “skirt” of long, narrow, 
+flexible green leaves mixed with brown dead leaves, 
+that form a large terminal rosette.
 leaf: n/a
 bark: n/a
-display: When they are in bloom they have tall, light brown, narrow inflorescences rising well above the crown. It's not a tree, but an asparagus!
+display: When they are in bloom they have tall, light brown, 
+narrow inflorescences rising well above the crown. 
+It's not a tree, but an asparagus!
 germ: n/a
 note1: n/a
 
@@ -155,7 +182,7 @@ display: Nopal with abundant red flowers in March.
 germ: n/a
 note1: n/a
 
-Papel:
+Papel dorado:
 subtitle: Bursera simaruba
 tree: Papel is a large spreading tree with multi-stemmed, twisting trunks, 10-30 m. The copper-red peeling bark is characteristic. Widely dispersed at lower elevations, with many in the upper Tempisque canyon on the East slope. Common names include  Palo mulato, Chacá, Cuajiote, Papel
 leaf: leaves are spirally arranged and pinnately compound with 7-11 leaflets. Leafless or semi-leafless in the dry season
@@ -222,6 +249,96 @@ bark: Bark
 display: Small, whitish, in fluffy clusters
 germ: Flat seed pods typical of legumes
 note1: big muscular limbs, forming a large spreading crown in older trees.
+
+Cazahuate:
+subtitle: Ipomoea arborescens
+tree: Morning Glory Tree in English,  is a fast-growing, semi-succulent tree, characterized by soft stems, white flowers in season, and heart-shaped leaves.
+leaf: heart shaped, ovate to lanceolate, with fine soft hairs on the underside. They drop after the rainy season.
+display: Large (1.6 to 2.6 inches), five-petaled, and typically white, often with a darker throat. Flowers from November to March, mostly after the leaves have fallen. A major nectar source for lesser long-nosed bats and hummingbirds.
+bark: smooth cream colored bark. A woody plant with soft, semi-succulent stems.
+display: n/a
+germ: n/a
+note1: n/a
+
+Copal bipinnatta:
+subtitle: Bursera  bipinnatta
+tree: Copal or bipinnata, is known for its fragrant and aromatic resin. A small to medium-sized tree with smooth, light gray bark and bipinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branches are finely divided. The closely related Bursera penicillata looks very similar overall, with less fine terminal branching, and serrated pinnate leaves.
+leaf: Bipinnate leaves (a central stem or rachis with opposite secondary stems).The tiny ovate leaflets are on the secondary stems except at the tip.
+bark: smooth light grey bark, often with white or yellowish lichen blotches. Frequently has resin streaks coming from injuries.
+bark2: smooth light grey bark, often with white or yellowish lichen blotches. Frequently has resin streaks coming from injuries.
+display: small yellowish-white flowers
+germ: small green ovate berries turn reddish with age.
+note1: n/a
+
+Copal bipinnatta:
+subtitle: Bursera  pencillata
+tree: also known as Copal or Mexican Lavender, known for its fragrance and aromatic resin, with a distinctive scent of anise or licorice,  A small to medium-sized tree with smooth, light gray bark and pinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branch tips are less finely branched than the closely related Bursera bipinnata, which has tiny ovate bipinnate leaves. Otherwise they look very similar.
+leaf: pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long.
+leaf2: pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long.
+bark: smooth, light gray bark, often with white or yellow fungal or lichen blotches.
+display: tiny white flowers
+germ: Bears ovate fruit with red or orange husks.
+note1: n/a
+
+Cuachalalate:
+subtitle: Cuachalalate
+tree: Cuachalalate is a medium to large tree, often with a sturdy trunk and distinctive thick blocky bark. They are plentiful between Turtle Pond and Levi Ridge on the Copal Chino route.
+leaf: Once-pinnate (not bipinnate), with many small, opposite oval leaflets
+leaf2: Once-pinnate (not bipinnate), with many small, opposite oval leaflets
+leaf3: Very distinctive thick, corky, blocky bark with deep fissures, this and the pinnate leaves are the most prominent field characters.
+leaf4: Very distinctive thick, corky, blocky bark with deep fissures, this and the pinnate leaves are the most prominent field characters.
+bark: n/a
+display: n/a
+germ: n/a
+note1: n/a
+
+Mexican Madrona:
+subtitle: Arbutus Xalapensis
+tree: Madroño Mexicano is found in the oak forests at higher elevations from ~2000–2500 m. Tree height is 5- 25 m. The red peeling bark is characteristic. They intermix, in small numbers, with the oak trees on the ridgetop. A close relative of the Madrona or Arbutus found in coastal areas from Oregon to BC.
+leaf: Evergreen, leathery leaves that are dark green on top and paler underneath, with reddish petioles.
+bark: peeling red outer bark revealing cinnamon- to brick-red inner bark.
+bark2: peeling red outer bark revealing cinnamon- to brick-red inner bark.
+display: pendent urn-shaped, creamy-white flowers in branched panicles.
+germ: Bright red or orange berries
+note1: n/a
+
+Mexican tree daisy:
+subtitle: Montanoa grandiflora
+tree: A tall shrub to 5 m, with beautiful large flower clusters from October through November.
+leaf: large, dark green, deeply lobed
+bark: n/a
+display: white petals, with orange yellow centers.
+germ: green when young, turning brown when older
+note1: n/a
+
+Papel verde:
+subtitle: Bursera fagaroides
+tree: Bursera fagaroides is a shrub or tree growing up to 10m, widespreading, with a very short, thick, greenish trunk with pealing bark. Common names are papel, torchwood, copal and fragrant bursera.
+leaf: pinnate, opposite, drought deciduous; 5-11 broadly lanceolate,  toothed or serrate, 1/2 to 1 1/2 inch long, aromatic leaflets per leaf, 4 inches overall, distinct citrus odor when crushed.
+bark: Tight and smooth, gold to brown and peeling to reveal gray-green. Often locally called Papel due to the peeling bark.
+display: n/a
+germ: Gray-brown, 1/3 inch long, splitting open at maturity.
+note1: n/a
+
+Quercus crassifolia:
+subtitle: Quercus crassifolia
+tree: Encino chicharron is a midsized oak to 15m, but occasionally to 25 m. With a gnarled, spreading canopy in open oak woodland. One of the dominant oaks between 1800–2500 m, especially on rocky slopes.
+leaf: Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib.
+leaf2: Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib.
+bark: n/a
+display: n/a
+germ: 
+germ2: 
+note1: n/a
+
+Quercus laurina:
+subtitle: Quercus laurina
+tree: Quercus laurina, or Mexican Laurel Oak, is known for its smaller glossy, lance-shaped leaves. A tall tree, up to 30 meters, with a dense, rounded crown.
+leaf: Glossy, dark green, lance-shaped, with a pale underside and a yellow midrib; new growth is bronze-red.
+bark: Smooth and gray, with lichen patches, becoming rough and flaky at the base. The smoother greyish bark is in contrast to the darker fissured bark of most other species.
+display: n/a
+germ: Produces small acorns that are partially enclosed in a saucer-like cup.
+note1: n/a
 
 // End of Column-row lists
 

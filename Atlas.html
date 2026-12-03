@@ -3,32 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-<title>Ajijic Tree Atlas</title>
+<title>Atlas</title>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-body{background:#0e0e12;color:#e8e4df;font-family:-apple-system,'Segoe UI',sans-serif;overflow:hidden;height:100vh;width:100vw;-webkit-tap-highlight-color:transparent}
-.h-track{display:flex;height:100vh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+body{background:#0e0e12;color:#e8e4df;font-family:-apple-system,'Segoe UI',sans-serif;overflow:hidden;height:100dvh;width:100vw;-webkit-tap-highlight-color:transparent}
+.h-track{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
 .h-track::-webkit-scrollbar{display:none}
-.column{flex:0 0 100vw;width:100vw;height:100vh;scroll-snap-align:start;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none}
+.column{flex:0 0 100vw;width:100vw;height:100dvh;scroll-snap-align:start;overflow-y:auto;overflow-x:hidden;scroll-snap-type:y mandatory;scrollbar-width:none}
 .column::-webkit-scrollbar{display:none}
 .column-label{position:sticky;top:0;z-index:10;padding:20px 24px 8px;background:linear-gradient(to bottom,#0e0e12 50%,transparent);text-align:center}
 .column-label .tree-name{font-size:1.0rem;color:#e8e4df;letter-spacing:.04em;font-weight:600}
 .column-label .subtitle{font-size:1.0rem;font-style:italic;color:#e8e4df;letter-spacing:.06em;margin-top:2px}
-.card{scroll-snap-align:start;width:100vw;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 28px 84px}
-.card .row-label{font-size:1.0rem;text-transform:uppercase;letter-spacing:.18em;color:#e8e4df;margin-bottom:10px}
+.card{scroll-snap-align:start;width:100vw;height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 28px 84px;overflow:hidden}
+.card .row-label{font-size:1.0rem;text-transform:uppercase;letter-spacing:.18em;color:#e8e4df;margin-bottom:10px;flex-shrink:0}
 .card .img-wrap{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:8px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.6);flex-shrink:0;position:relative}
 .card .img-wrap.na-cell{background:#a8c8e0;display:flex;align-items:center;justify-content:center}
 .card img{width:100%;height:100%;object-fit:cover;display:block;background:#1a1a22;transform-origin:center center;transition:transform .15s ease;user-select:none;-webkit-user-select:none}
 .card video{width:100%;height:100%;object-fit:cover;display:block;background:#1a1a22;border-radius:8px}
 .card .video-wrap{width:100%;max-width:300px;aspect-ratio:9/16;border-radius:8px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.6);flex-shrink:0;position:relative}
-.card .caption{font-size:1.0rem;line-height:1.5;margin-top:14px;color:#e8e4df;font-weight:300;text-align:center;max-width:300px}
+.card .caption{font-size:1.0rem;line-height:1.5;margin-top:14px;color:#e8e4df;font-weight:300;text-align:center;max-width:300px;width:100%;max-height:min(25dvh,180px);overflow-y:auto;overscroll-behavior:contain;min-height:0;flex-shrink:0;scrollbar-width:thin}
 .card .text-body{width:100%;max-width:300px;aspect-ratio:9/16;overflow-y:auto;padding:24px;background:#14141c;border:1px solid #2a2a34;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.6);font-size:0.95rem;line-height:1.7;color:#e8e4df;font-weight:300;scrollbar-width:thin;scrollbar-color:#2a2a34 transparent}
 .card .text-body::-webkit-scrollbar{width:4px}
 .card .text-body::-webkit-scrollbar-thumb{background:#2a2a34;border-radius:2px}
-.card .html-body{width:100%;max-width:300px;max-height:60vh;overflow-y:auto;padding:24px;background:#14141c;border:1px solid #2a2a34;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.6);font-size:0.95rem;line-height:1.7;color:#e8e4df;scrollbar-width:thin;scrollbar-color:#2a2a34 transparent}
+.card .html-body{width:100%;max-width:300px;max-height:60dvh;overflow-y:auto;padding:24px;background:#14141c;border:1px solid #2a2a34;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.6);font-size:0.95rem;line-height:1.7;color:#e8e4df;scrollbar-width:thin;scrollbar-color:#2a2a34 transparent}
 .card .html-body::-webkit-scrollbar{width:4px}
 .card .html-body::-webkit-scrollbar-thumb{background:#2a2a34;border-radius:2px}
-.card .audio-ctrl{margin-top:12px;display:flex;align-items:center;gap:10px}
+.card .audio-ctrl{margin-top:12px;display:flex;align-items:center;gap:10px;width:100%;max-width:300px;flex-shrink:0}
 .card .audio-btn{width:40px;height:40px;border-radius:50%;border:1px solid #3a4a32;background:rgba(122,154,106,0.15);color:#7a9a6a;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s}
 .card .audio-btn:hover{background:rgba(122,154,106,0.3)}
 .card .audio-progress{flex:1;height:3px;background:#1a1a24;border-radius:2px;overflow:hidden;cursor:pointer}
@@ -47,7 +47,7 @@ body{background:#0e0e12;color:#e8e4df;font-family:-apple-system,'Segoe UI',sans-
 </head>
 <body>
 <div class="load-splash" id="loadSplash">
-<div class="title">Ajijic Tree Atlas</div>
+<div class="title">Atlas</div>
 <div class="spinner"></div>
 <div id="loadMsg" style="margin-top:12px;font-size:0.75rem;color:#8a857e">Connecting…</div>
 <div class="progress"><div class="progress-bar" id="loadBar"></div></div>
@@ -56,14 +56,14 @@ body{background:#0e0e12;color:#e8e4df;font-family:-apple-system,'Segoe UI',sans-
 <button class="arrow left" id="arrowLeft">‹</button>
 <button class="arrow right" id="arrowRight">›</button>
 <script>
-var colNames=["Cardon","Ceiba","Chilicote","Cojoton","Encino Magnolia","Encino Roble","Guaje","Guanacaste","Huizache","Maguey","Myrtle","Nolina","Nopal","Papel","Pistacia Mexicana","Quebracho","Rock Fig","Strangler Fig","Tepeguaje"];
-var colLatin=["Pachycereus pecten-aboriginum","Ceiba aesculifolia","Erythrina flabelliformis","Tabernaemontana donnell-smithii","Quercus magnoliifolia","Quercus rugosa","Leucaena leucocephala","Enterolobium cyclocarpum","Vachellia pennatula","Agave inaequidens","Eugenia capuli","Nolina longifolia","Opuntia ficus-indica","Bursera simaruba","pistacho silvestre","Lysiloma divaricatum","Ficus petiolaris","Ficus cotinifolia","Lysiloma acapulcense"];
+var colNames=["Cardon","Ceiba","Chilicote","Cojoton","Encino Magnolia","Encino Roble","Guaje","Guanacaste","Huizache","Maguey","Myrtle","Nolina","Nopal","Papel","Pistacia Mexicana","Quebracho","Rock Fig","Strangler Fig","Tepeguaje","Morning Glory Tree","Copal bipinnatta","Copal pencillata","Cuachalalate","Mexican Madrona","Mexican tree daisy","Papel fragaroides","Quercus crassifolia","Quercus laurina"];
+var colLatin=["Pachycereus pecten-aboriginum","Ceiba aesculifolia","Erythrina flabelliformis","Tabernaemontana donnell-smithii","Quercus magnoliifolia","Quercus rugosa","Leucaena leucocephala","Enterolobium cyclocarpum","Vachellia pennatula","Agave inaequidens","Eugenia capuli","Nolina longifolia","Bursera simaruba","","pistacho silvestre","Lysiloma divaricatum","Ficus petiolaris","Ficus cotinifolia","Ipomoea arborescens","","Bursera  pencillata","","Cuachalalate","Arbutus Xalapensis","Bursera fagaroides","","Quercus crassifolia","Quercus laurina"];
 var rowNames=["tree","leaf","bark","display","germ","note1","note2"];
-var nCols=19,nRows=7;
+var nCols=28,nRows=7;
 var cells=[
   [
-    {"type":"photo+audio","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cardon.tree.jpg","audioUrl":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cardon.tree.m4a","caption":"Cardón is a large candelabra form cactus with many upright columns arising from the base."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cardon.leaf.jpg","caption":"Bluish-green stems with a waxy look. Numerous ribs (typically ~10–12)."},
+    {"type":"photo+audio","url":"https://RonaldHolmes/AjijicTreeAtlas/Cardon.tree.jpg","audioUrl":"https://RonaldHolmes/AjijicTreeAtlas/Cardon.tree.m4a","caption":"Cardón is a large candelabra form cactus with many upright columns arising from the base."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Cardon.leaf.jpg","caption":"Bluish-green stems with a waxy look. Numerous ribs (typically ~10–12)."},
     {"type":"empty","caption":""},
     {"type":"text","body":"The forested mountains above Lake Chapala, the Sierra de San Juan Cosalá, \r\nare part of the Bajío Dry Forests ecoregion of west central Mexico. \r\nDue to agricultural, residential, and industrial development in the Bajío, \r\nonly about 5% of the original habitat remains. \r\nSo the Sierra de San Juan Cosalá is a very significant remnant of \r\noriginal forest that remains largely undeveloped, \r\nand is at least partially protected.","caption":""},
     {"type":"na","caption":"n/a"},
@@ -71,165 +71,246 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Ceiba.tree.jpg","caption":"Ceiba, aka pochote or kapok, is a large tree that can reach up to 30 meters (100 feet) tall, with a thick trunk covered in large, conical thorns. Leaves are palmately compound, and bears fruit filled with silky fiber."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Ceiba.leaf.jpg","caption":"Palmately compound leathery leaves with about seven leaflets."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Ceiba.bark.jpg","caption":"Gray to brown with whitish or yellow fungal patches, covered in conical thorns especially in young trees."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Ceiba.display.jpg","caption":"Large flowers, white to pale pink, with five petals, blooming in spring and collapsing by day."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Ceiba.germ.jpg","caption":"A large, football-shaped capsule that splits open to reveal seeds embedded in a soft, white, silky fiber (kapok)."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Ceiba.tree.jpg","caption":"Ceiba, aka pochote or kapok, is a large tree that can reach up to 30 meters (100 feet) tall, with a thick trunk covered in large, conical thorns. Leaves are palmately compound, and bears fruit filled with silky fiber."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Ceiba.leaf.jpg","caption":"Palmately compound leathery leaves with about seven leaflets."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Ceiba.bark.jpg","caption":"Gray to brown with whitish or yellow fungal patches, covered in conical thorns especially in young trees."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Ceiba.display.jpg","caption":"Large flowers, white to pale pink, with five petals, blooming in spring and collapsing by day."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Ceiba.germ.jpg","caption":"A large, football-shaped capsule that splits open to reveal seeds embedded in a soft, white, silky fiber (kapok)."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Chilicote.tree.jpg","caption":"Chilicote, aka Western Coralbean, is a small tree up to 5 m high, found mostly at higher elevations, although there a few lower down. There is a small grove above the Campanaria."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Chilicote.leaf.jpg","caption":"trifoliate - groups of three leaflets, stiff and leathery, generally broader than long."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Chilicote.bark.jpg","caption":"fairly smooth, mottled pink, with greenish patches. The bark coloration is a very distinctive feature."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Chilicote.display.jpg","caption":"bright scarlet, about 4 cm long, very distinctive."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Chilicote.germ.jpg","caption":"Pods and Seeds: brown, tapered toward both ends, 15cm long. Splitting open when ripe to show oval scarlet-red seeds up to 1.5 cm across, seeds are poisonous."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Chilicote.tree.jpg","caption":"Chilicote, aka Western Coralbean, is a small tree up to 5 m high, found mostly at higher elevations, although there a few lower down. There is a small grove above the Campanaria."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Chilicote.leaf.jpg","caption":"trifoliate - groups of three leaflets, stiff and leathery, generally broader than long."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Chilicote.bark.jpg","caption":"fairly smooth, mottled pink, with greenish patches. The bark coloration is a very distinctive feature."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Chilicote.display.jpg","caption":"bright scarlet, about 4 cm long, very distinctive."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Chilicote.germ.jpg","caption":"Pods and Seeds: brown, tapered toward both ends, 15cm long. Splitting open when ripe to show oval scarlet-red seeds up to 1.5 cm across, seeds are poisonous."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cojoton.tree.jpg","caption":"Cojoton is commonly known as the horse balls tree, referencing the egg shaped pods it produces. In Spanish, it is called huevos de caballo, cojones de burro, cojón de mico, or cojotón. It grows to 20m."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cojoton.leaf.jpg","caption":"broad ovate leaves with an extended pointed tip, and pinnate parallel veins to the leaf margins."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cojoton.bark.jpg","caption":"smooth brown bark"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Cojoton.tree.jpg","caption":"Cojoton is commonly known as the horse balls tree, referencing the egg shaped pods it produces. In Spanish, it is called huevos de caballo, cojones de burro, cojón de mico, or cojotón. It grows to 20m."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Cojoton.leaf.jpg","caption":"broad ovate leaves with an extended pointed tip, and pinnate parallel veins to the leaf margins."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Cojoton.bark.jpg","caption":"smooth brown bark"},
     {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Cojoton.germ.jpg","caption":"egg-shaped shaped green pods about 5 cm diameter, splitting open to reveal a red fruity interior, and exudes a sticky white latex."},
-    {"type":"na","caption":"n/a"},
-    {"type":"empty","caption":""}
-  ],
-  [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Encino%20Magnolia.tree.jpg","caption":"Quercus magnoliifolia is an oak species characterized by its very large leaves 20 to 30 cm (12 in) long. A tall tree to 20 m. Found in the oak forests at higher elevations, and most common in the Hidden Valley area."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Encino%20Magnolia.leaf.jpg","caption":"Largest leaves of any local oak species, up to 30 cm (12 in) long. Thick, green and leathery, widely egg-shaped, wavy edges, shallowly lobed, green on the top but covered with yellowish hairs under. Venation shows a strong midrib with evenly spaced secondary veins."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Encino%20Magnolia.bark.jpg","caption":"Rough, deeply fissured bark"},
-    {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Encino%20Magnolia.germ.jpg","caption":"large acorns with shallow cups, usually solitary or paired."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Cojoton.germ.jpg","caption":"egg-shaped shaped green pods about 5 cm diameter, splitting open to reveal a red fruity interior, and exudes a sticky white latex."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Encino_Roble.tree.jpg","caption":"Encino Roble is a common oak at the high elevations on the skyridge. A medium sized tree, to 15 meters tall, with a broad crown, with stout, spreading limbs."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Encino_Roble.leaf.jpg","caption":"Rugosa leaves are thick, leathery, with a strongly rugose (wrinkled/bullate) surface; irregular shallow lobing rather than sharp teeth;"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Encino_Roble.bark.jpg","caption":"Dark gray-brown, rough and blocky on mature trees"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Encino%20Magnolia.tree.jpg","caption":"Quercus magnoliifolia is an oak species characterized by its very large leaves 20 to 30 cm (12 in) long. A tall tree to 20 m. Found in the oak forests at higher elevations, and most common in the Hidden Valley area."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Encino%20Magnolia.leaf.jpg","caption":"Largest leaves of any local oak species, up to 30 cm (12 in) long. Thick, green and leathery, widely egg-shaped, wavy edges, shallowly lobed, green on the top but covered with yellowish hairs under. Venation shows a strong midrib with evenly spaced secondary veins."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Encino%20Magnolia.bark.jpg","caption":"Rough, deeply fissured bark"},
     {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Encino_Roble.germ.jpg","caption":"brown, fairly long with pointed tips"},
-    {"type":"na","caption":"n/a"},
-    {"type":"empty","caption":""}
-  ],
-  [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guaje.tree.jpg","caption":"Guaje -- akakwhite leadtree -- is a medium sized, fast-growing tree, 3–20 m. Widely dispersed and abundant at the lower elevations on the hillsides. Common names include guaje, white leadtree, river tamarind"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guaje.leaf.jpg","caption":"Bipinnate, feathery appearance"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guaje.bark.jpg","caption":"greyish white, radial circular rings, cork like texture."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guaje.display.jpg","caption":"white, round"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guaje.germ.jpg","caption":"Seed pods: long narrow pods 15- 20 cm, green becoming brown to redish hue, usually abundant. The pods have edible seeds, and some locals harvest them when they start to mature in December and January."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Encino%20Magnolia.germ.jpg","caption":"large acorns with shallow cups, usually solitary or paired."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guanacaste.tree.jpg","caption":"Guanacaste -- aka Elephant-ear Tree -- is a medium to large tree, growing to 25–30 m tall. The crown is broad and widely spreading, often with a spherical crown. Common at lower elevations. It has distinctive, curiously shaped seedpods."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guanacaste.leaf.jpg","caption":"bipinnate compound, 15–40 cm long and 17 cm broad. Foliage is slightly yellowish green. Starts to shed leaves in December, at the start of the dry season."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guanacaste.bark.jpg","caption":"light gray to brown, with prominent dark reddish-brown vertical fissures."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guanacaste.display.jpg","caption":"Small, white flowers grouped in round heads."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Guanacaste.germ.jpg","caption":"Large, woody, ear-shaped pods that are dark brown containing large, flat seeds. A distinctive feature unlike the seed pods on other similar trees."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Encino_Roble.tree.jpg","caption":"Encino Roble is a common oak at the high elevations on the skyridge. A medium sized tree, to 15 meters tall, with a broad crown, with stout, spreading limbs."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Encino_Roble.leaf.jpg","caption":"Rugosa leaves are thick, leathery, with a strongly rugose (wrinkled/bullate) surface; irregular shallow lobing rather than sharp teeth;"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Encino_Roble.bark.jpg","caption":"Dark gray-brown, rough and blocky on mature trees"},
+    {"type":"na","caption":"n/a"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Encino_Roble.germ.jpg","caption":"brown, fairly long with pointed tips"},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Huizache.tree.jpg","caption":"Huizache -- aka Fern-Leaf Acacia -- is a thorny, small tree or shrub, with a spreading crown, growing 3-10 meters tall."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Huizache.leaf.jpg","caption":"bipinnate, fern-like, finely divided leaves."},
-    {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Huizache.display.jpg","caption":"Small, yellow, spherical clusters (puffballs) appearing in the dry season."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Huizache.germ.jpg","caption":"Legume pods, rich in protein, valuable for wildlife and livestock."},
-    {"type":"na","caption":"n/a"},
-    {"type":"empty","caption":""}
-  ],
-  [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.tree.jpg","caption":"Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge. It has a large, open rosette with long, lanceolate green leaves. Prominent marginal teeth and a strong terminal spine."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.leaf.jpg","caption":"Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge. It has a large, open rosette with long, lanceolate green leaves. Prominent marginal teeth and a strong terminal spine."},
-    {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.display.jpg","caption":"When they flower at the end of their life cycle, they sprout a tall, robust paniculate inflorescence with many rounded, umbel-like flower clusters. The yellow flowers have long stamens and a thick green to reddish peduncle.The flowering structure is widely spaced and tree-like."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Maguey.germ.jpg","caption":"turning yellow to red"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guaje.tree.jpg","caption":"Guaje -- akakwhite leadtree -- is a medium sized, fast-growing tree, 3–20 m. Widely dispersed and abundant at the lower elevations on the hillsides. Common names include guaje, white leadtree, river tamarind"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guaje.leaf.jpg","caption":"Bipinnate, feathery appearance"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guaje.bark.jpg","caption":"greyish white, radial circular rings, cork like texture."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guaje.display.jpg","caption":"white, round"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guaje.germ.jpg","caption":"Seed pods: long narrow pods 15- 20 cm, green becoming brown to redish hue, usually abundant. The pods have edible seeds, and some locals harvest them when they start to mature in December and January."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Myrtle.tree.jpg","caption":"Aka Capulín silvestre or Arrayán __ medium sized tree, with glossy green leaves that remain on the tree into the dry season. There are several along the Copal Chino trail."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Myrtle.leaf.jpg","caption":"alternate, thick, glossy, smooth margins, strongly arcuate veins (veins that curve toward the leaf tip)"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Myrtle.bark.jpg","caption":"rough, fissured, gray-brown on mature trunks"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Myrtle.display.jpg","caption":"small, white, with many long stamens"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Myrtle.germ.jpg","caption":"oval seeds on short stalks on older wood."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guanacaste.tree.jpg","caption":"Guanacaste -- aka Elephant-ear Tree -- is a medium to large tree, growing to 25–30 m tall. The crown is broad and widely spreading, often with a spherical crown. Common at lower elevations. It has distinctive, curiously shaped seedpods."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guanacaste.leaf.jpg","caption":"bipinnate compound, 15–40 cm long and 17 cm broad. Foliage is slightly yellowish green. Starts to shed leaves in December, at the start of the dry season."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guanacaste.bark.jpg","caption":"light gray to brown, with prominent dark reddish-brown vertical fissures."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guanacaste.display.jpg","caption":"Small, white flowers grouped in round heads."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Guanacaste.germ.jpg","caption":"Large, woody, ear-shaped pods that are dark brown containing large, flat seeds. A distinctive feature unlike the seed pods on other similar trees."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nolina.tree.jpg","caption":"Nolina -- aka Bear grass -- is an unusual tree-like plant 3 - 5m tall,  found in the oak forest zone on or near the skyridge at 2000+m. It has a clear trunk, dark fissured bark, with a dense “skirt” of long, narrow, flexible green leaves mixed with brown dead leaves, that form a large terminal rosette."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Huizache.tree.jpg","caption":"Huizache -- aka Fern-Leaf Acacia -- is a thorny, small tree or shrub,"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Huizache.leaf.jpg","caption":"bipinnate, fern-like, finely divided leaves."},
     {"type":"na","caption":"n/a"},
-    {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nolina.display.jpg","caption":"When they are in bloom they have tall, light brown, narrow inflorescences rising well above the crown. It's not a tree, but an asparagus!"},
-    {"type":"na","caption":"n/a"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Huizache.display.jpg","caption":"Small, yellow, spherical clusters (puffballs) appearing in the dry season."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Huizache.germ.jpg","caption":"Legume pods, rich in protein, valuable for wildlife and livestock."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nopal.tree.jpg","caption":"Nopal -- aka prickly pear -- is the most common wild tree-forming nopal cactus, to 7 m tall, found at elevations 1600–2400 m. It has an arborescent, tree-like form with a single woody trunk and spreading crown."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nopal.leaf.jpg","caption":"Medium-sized, oval to obovate cladodes, the spiny paddle-like, thick and succulent leaves of the plant. With the spines removed it is commonly used in mexican cuisine."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Maguey.tree.jpg","caption":"Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Maguey.leaf.jpg","caption":"A large, open rosette with long, lanceolate green leaves,"},
     {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Nopal.display.jpg","caption":"Nopal with abundant red flowers in March."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Maguey.display.jpg","caption":"When they flower at the end of their life cycle, they sprout a tall,"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Maguey.germ.jpg","caption":"turning yellow to red"},
+    {"type":"na","caption":"n/a"},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Myrtle.tree.jpg","caption":"Aka Capulín silvestre or Arrayán __ medium sized tree, with glossy green leaves that remain on the tree into the dry season. There are several along the Copal Chino trail."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Myrtle.leaf.jpg","caption":"alternate, thick, glossy, smooth margins, strongly arcuate veins (veins that curve toward the leaf tip)"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Myrtle.bark.jpg","caption":"rough, fissured, gray-brown on mature trunks"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Myrtle.display.jpg","caption":"small, white, with many long stamens"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Myrtle.germ.jpg","caption":"oval seeds on short stalks on older wood."},
+    {"type":"na","caption":"n/a"},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Nolina.tree.jpg","caption":"Nolina -- aka Bear grass -- is an unusual tree-like plant 3 - 5m tall,"},
+    {"type":"na","caption":"n/a"},
+    {"type":"na","caption":"n/a"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Nolina.display.jpg","caption":"When they are in bloom they have tall, light brown,"},
     {"type":"na","caption":"n/a"},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Papel.tree.jpg","caption":"Papel is a large spreading tree with multi-stemmed, twisting trunks, 10-30 m. The copper-red peeling bark is characteristic. Widely dispersed at lower elevations, with many in the upper Tempisque canyon on the East slope. Common names include  Palo mulato, Chacá, Cuajiote, Papel"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Papel.leaf.jpg","caption":"leaves are spirally arranged and pinnately compound with 7-11 leaflets. Leafless or semi-leafless in the dry season"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Papel.bark.jpg","caption":"strongly exfoliating coppery-reddish brown peeling bark. Freshly exposed bark is smooth, green to olive. Often locally called Papel due to the peeling bark."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Papel.display.jpg","caption":"Small, creamy-white to pale green"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Nopal.tree.jpg","caption":"Papel is a large spreading tree with multi-stemmed, twisting trunks, 10-30 m. The copper-red peeling bark is characteristic. Widely dispersed at lower elevations, with many in the upper Tempisque canyon on the East slope. Common names include  Palo mulato, Chacá, Cuajiote, Papel"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Nopal.leaf.jpg","caption":"leaves are spirally arranged and pinnately compound with 7-11 leaflets. Leafless or semi-leafless in the dry season"},
+    {"type":"empty","caption":"strongly exfoliating coppery-reddish brown peeling bark. Freshly exposed bark is smooth, green to olive. Often locally called Papel due to the peeling bark."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Nopal.display.jpg","caption":"Small, creamy-white to pale green"},
     {"type":"na","caption":"n/a"},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.tree.jpg","caption":"Mexican pistache is characterized by their glossy green pinnate leaves. A medium to large tree (5-15m.) Widely dispersed on the hillsides, with many on the lower slopes of the Tempisque Horse trail. Unfortunately they do not produce edible pistachos."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.leaf.jpg","caption":"compound pinnate leaf, with 7–15 opposite leaflets, elliptic–oblong. Slightly leathery, glossy green. Rachis reddish to tan. Often growing fan-like from the branch tips. The leaves stay on the trees well into the dry season, providing welcome shade in hot weather. The crushed leaves have a resinous smell."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.bark.jpg","caption":"Dark gray to brown"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Pistacia%20Mexicana.display.jpg","caption":"Cream white flowers become small red to black drupes (pea-sized) on female trees."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Papel.tree.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Papel.leaf.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Papel.bark.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Papel.display.jpg","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Pistacia%20Mexicana.tree.jpg","caption":"Mexican pistache is characterized by their glossy green pinnate leaves."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Pistacia%20Mexicana.leaf.jpg","caption":"compound pinnate leaf, with 7–15 opposite leaflets, elliptic–oblong."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Pistacia%20Mexicana.bark.jpg","caption":"Dark gray to brown"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Pistacia%20Mexicana.display.jpg","caption":"Cream white flowers become small red to black drupes (pea-sized) on female trees."},
     {"type":"na","caption":"n/a"},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Quebracho.tree.jpg","caption":"Typically a small to medium-sized tree, densely branched, with an open spreading crown up to 15m. A much smaller tree than the related species Tepeguaje. Widely dispersed locally at lower elevations. There are many on the crosstrail west of the Capilla junction."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Quebracho.leaf.jpg","caption":"Bipinnate, many small leaflets (usually 10–30+ per pinna)"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Quebracho.bark.jpg","caption":"Gray to brown, slightly fissured with age. Younger bark is smoother. The related Tepeguaje has much coarser fissured dark brown bark."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Quebracho.display.jpg","caption":"Creamy-white, puffball-like clusters"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Quebracho.germ.jpg","caption":"Flat, thin, and often twisted or spiraled as they dry, 5–9 cm long. Brown at maturity. Often in large quantities, with dense clusters. They look like Tepeguaje pods but much smaller."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quebracho.tree.jpg","caption":"Typically a small to medium-sized tree, densely branched, with an open spreading crown up to 15m. A much smaller tree than the related species Tepeguaje. Widely dispersed locally at lower elevations. There are many on the crosstrail west of the Capilla junction."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quebracho.leaf.jpg","caption":"Bipinnate, many small leaflets (usually 10–30+ per pinna)"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quebracho.bark.jpg","caption":"Gray to brown, slightly fissured with age. Younger bark is smoother. The related Tepeguaje has much coarser fissured dark brown bark."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quebracho.display.jpg","caption":"Creamy-white, puffball-like clusters"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quebracho.germ.jpg","caption":"Flat, thin, and often twisted or spiraled as they dry, 5–9 cm long. Brown at maturity. Often in large quantities, with dense clusters. They look like Tepeguaje pods but much smaller."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Rock_Fig.tree.jpg","caption":"The Rock Fig, locally Amate or Tescalame, has a distinctive cream colored trunk. A large tree to 30m, with distinctive heart shaped leaves. The Nahuatl word, Tescalame, ‘tescal’ is rock and ‘amate' is paper made from the bark."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Rock_Fig.leaf.jpg","caption":"large, leathery, heart-shaped (cordate) leaves, dark green with pinkish-white veins and tufts of white hairs on the underside."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Rock_Fig.bark.jpg","caption":"smooth and cream colored, wiith roots often spreading over rock surfaces"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Rock_Fig.tree.jpg","caption":"The Rock Fig, locally Amate or Tescalame, has a distinctive cream colored trunk. A large tree to 30m, with distinctive heart shaped leaves. The Nahuatl word, Tescalame, ‘tescal’ is rock and ‘amate' is paper made from the bark."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Rock_Fig.leaf.jpg","caption":"large, leathery, heart-shaped (cordate) leaves, dark green with pinkish-white veins and tufts of white hairs on the underside."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Rock_Fig.bark.jpg","caption":"smooth and cream colored, wiith roots often spreading over rock surfaces"},
     {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Rock_Fig.germ.jpg","caption":"Produces small, greenish figs, turning reddish with age. Like many figs, it produces a sap (ficusin) that can cause skin irritation or swelling if ingested."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Rock_Fig.note1.jpg","caption":"The Rock Fig often grows on rocky cliffs, with roots spreading over rock faces to find moisture."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Rock_Fig.note2.jpg","caption":"large muscular branches, forming a spreading crown on older trees."}
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Rock_Fig.germ.jpg","caption":"Produces small, greenish figs, turning reddish with age. Like many figs, it produces a sap (ficusin) that can cause skin irritation or swelling if ingested."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Rock_Fig.note1.jpg","caption":"The Rock Fig often grows on rocky cliffs, with roots spreading over rock faces to find moisture."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Rock_Fig.note2.jpg","caption":"large muscular branches, forming a spreading crown on older trees."}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Strangler_Fig.tree.jpg","caption":"Locally Nacapul or Alamo, a tree with glossy leathery leaves, a robust trunk, large tree to 30 m. It starts as an epiphyte, sending roots down to envelop and constrict its host tree."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Strangler_Fig.leaf.jpg","caption":"elliptic to obovate, thick and leathery, smooth margins, rounded to slightly pointed tips, with a strong yellowish midrib with fine lateral veins."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Strangler_Fig.bark.jpg","caption":"smooth , gray-brown bark"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Strangler_Fig.tree.jpg","caption":"Locally Nacapul or Alamo, a tree with glossy leathery leaves, a robust trunk, large tree to 30 m. It starts as an epiphyte, sending roots down to envelop and constrict its host tree."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Strangler_Fig.leaf.jpg","caption":"elliptic to obovate, thick and leathery, smooth margins, rounded to slightly pointed tips, with a strong yellowish midrib with fine lateral veins."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Strangler_Fig.bark.jpg","caption":"smooth , gray-brown bark"},
     {"type":"na","caption":"n/a"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Strangler_Fig.germ.jpg","caption":"small green figs along the stems turning reddish when ripe."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Strangler_Fig.note1.jpg","caption":"Often with exposed roots covering rocks or other trees - hence its common name, strangler fig."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Strangler_Fig.note2.jpg","caption":"It starts as an epiphyte, sending roots down to envelop and constrict its host tree. In this photo a Tepeguaje is getting enveloped by a strangler fig, which will eventually overcome the Tepeguaje."}
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Strangler_Fig.germ.jpg","caption":"small green figs along the stems turning reddish when ripe."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Strangler_Fig.note1.jpg","caption":"Often with exposed roots covering rocks or other trees - hence its common name, strangler fig."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Strangler_Fig.note2.jpg","caption":"It starts as an epiphyte, sending roots down to envelop and constrict its host tree. In this photo a Tepeguaje is getting enveloped by a strangler fig, which will eventually overcome the Tepeguaje."}
   ],
   [
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Tepeguaje.tree.jpg","caption":"Tepeguajes are the most common large apex canopy trees on the hillsides above Ajijic, with dark fissured bark and feathery bipinnate leaves. Typically grows 5-20 meters tall, sometimes reaching 30 meters. Some specimens are very large with huge spreading crowns. Trees retain their leaves well into the dry season."},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Tepeguaje.leaf.jpg","caption":"Fine, feathery, bipinnate (similar to acacia)"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Tepeguaje.bark.jpg","caption":"Bark"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Tepeguaje.display.jpg","caption":"Small, whitish, in fluffy clusters"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Tepeguaje.germ.jpg","caption":"Flat seed pods typical of legumes"},
-    {"type":"photo","url":"https://davidkurtrose.github.io/AjijicTreeAtlas/Tepeguaje.note1.jpg","caption":"big muscular limbs, forming a large spreading crown in older trees."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Tepeguaje.tree.jpg","caption":"Morning Glory Tree in English,  is a fast-growing, semi-succulent tree, characterized by soft stems, white flowers in season, and heart-shaped leaves."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Tepeguaje.leaf.jpg","caption":"heart shaped, ovate to lanceolate, with fine soft hairs on the underside. They drop after the rainy season."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Tepeguaje.bark.jpg","caption":"smooth cream colored bark. A woody plant with soft, semi-succulent stems."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Tepeguaje.display.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Tepeguaje.germ.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Tepeguaje.note1.jpg","caption":""},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_bipinnatta.tree.jpg","caption":"also known as Copal or Mexican Lavender, known for its fragrance and aromatic resin, with a distinctive scent of anise or licorice,  A small to medium-sized tree with smooth, light gray bark and pinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branch tips are less finely branched than the closely related Bursera bipinnata, which has tiny ovate bipinnate leaves. Otherwise they look very similar."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_bipinnatta.leaf.jpg","caption":"pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_bipinnatta.bark.jpg","caption":"smooth, light gray bark, often with white or yellow fungal or lichen blotches."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_bipinnatta.display.jpg","caption":"tiny white flowers"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_bipinnatta.germ.jpg","caption":"Bears ovate fruit with red or orange husks."},
+    {"type":"na","caption":"n/a"},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_pencillata.tree.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_pencillata.leaf.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_pencillata.bark.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_pencillata.display.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Copal_pencillata.germ.jpg","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Cuachalalate.tree.jpg","caption":"Cuachalalate is a medium to large tree, often with a sturdy trunk and distinctive thick blocky bark. They are plentiful between Turtle Pond and Levi Ridge on the Copal Chino route."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Cuachalalate.leaf.jpg","caption":"Once-pinnate (not bipinnate), with many small, opposite oval leaflets"},
+    {"type":"na","caption":"n/a"},
+    {"type":"na","caption":"n/a"},
+    {"type":"na","caption":"n/a"},
+    {"type":"na","caption":"n/a"},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_Madrona.tree.jpg","caption":"Madroño Mexicano is found in the oak forests at higher elevations from ~2000–2500 m. Tree height is 5- 25 m. The red peeling bark is characteristic. They intermix, in small numbers, with the oak trees on the ridgetop. A close relative of the Madrona or Arbutus found in coastal areas from Oregon to BC."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_Madrona.leaf.jpg","caption":"Evergreen, leathery leaves that are dark green on top and paler underneath, with reddish petioles."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_Madrona.bark.jpg","caption":"peeling red outer bark revealing cinnamon- to brick-red inner bark."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_Madrona.display.jpg","caption":"pendent urn-shaped, creamy-white flowers in branched panicles."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_Madrona.germ.jpg","caption":"Bright red or orange berries"},
+    {"type":"na","caption":"n/a"},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_tree_daisy.tree.jpg","caption":"Bursera fagaroides is a shrub or tree growing up to 10m, widespreading, with a very short, thick, greenish trunk with pealing bark. Common names are papel, torchwood, copal and fragrant bursera."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_tree_daisy.leaf.jpg","caption":"pinnate, opposite, drought deciduous; 5-11 broadly lanceolate,  toothed or serrate, 1/2 to 1 1/2 inch long, aromatic leaflets per leaf, 4 inches overall, distinct citrus odor when crushed."},
+    {"type":"empty","caption":"Tight and smooth, gold to brown and peeling to reveal gray-green. Often locally called Papel due to the peeling bark."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_tree_daisy.display.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Mexican_tree_daisy.germ.jpg","caption":"Gray-brown, 1/3 inch long, splitting open at maturity."},
+    {"type":"na","caption":"n/a"},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Papel_fragaroides.tree.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Papel_fragaroides.leaf.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Papel_fragaroides.bark.jpg","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Papel_fragaroides.germ.jpg","caption":""},
+    {"type":"empty","caption":""},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quercus_crassifolia.tree.jpg","caption":"Encino chicharron is a midsized oak to 15m, but occasionally to 25 m. With a gnarled, spreading canopy in open oak woodland. One of the dominant oaks between 1800–2500 m, especially on rocky slopes."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quercus_crassifolia.leaf.jpg","caption":"Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib."},
+    {"type":"na","caption":"n/a"},
+    {"type":"na","caption":"n/a"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quercus_crassifolia.germ.jpg","caption":""},
+    {"type":"na","caption":"n/a"},
+    {"type":"empty","caption":""}
+  ],
+  [
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quercus_laurina.tree.jpg","caption":"Quercus laurina, or Mexican Laurel Oak, is known for its smaller glossy, lance-shaped leaves. A tall tree, up to 30 meters, with a dense, rounded crown."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quercus_laurina.leaf.jpg","caption":"Glossy, dark green, lance-shaped, with a pale underside and a yellow midrib; new growth is bronze-red."},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quercus_laurina.bark.jpg","caption":"Smooth and gray, with lichen patches, becoming rough and flaky at the base. The smoother greyish bark is in contrast to the darker fissured bark of most other species."},
+    {"type":"na","caption":"n/a"},
+    {"type":"photo","url":"https://RonaldHolmes/AjijicTreeAtlas/Quercus_laurina.germ.jpg","caption":"Produces small acorns that are partially enclosed in a saucer-like cup."},
+    {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ]
 ];
@@ -293,6 +374,31 @@ function buildAudioCtrl(audioSrc,card){
   return ctrl;
 }
 
+// Keep each cell's media inside the height left by its label, caption and controls.
+// Width follows height so photo and video frames retain their aspect ratio.
+function fitCardMedia(card){
+  var media=card.querySelector('.img-wrap,.video-wrap,.text-body,.html-body');
+  if(!media)return;
+  var cs=getComputedStyle(card);
+  var available=card.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);
+  for(var child of card.children){
+    if(child===media)continue;
+    var style=getComputedStyle(child);
+    available-=child.offsetHeight+parseFloat(style.marginTop)+parseFloat(style.marginBottom);
+  }
+  available=Math.max(0,available);
+  if(media.matches('.img-wrap,.video-wrap')){
+    var ratio=media.style.aspectRatio==='1 / 1'?1:9/16;
+    var width=Math.max(0,Math.min(300,card.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),available*ratio));
+    media.style.width=width+'px';
+  }else{
+    media.style.maxHeight=Math.max(0,Math.min(available,media.classList.contains('html-body')?card.clientHeight*.6:available))+'px';
+  }
+}
+function fitAllCardMedia(){document.querySelectorAll('.card').forEach(fitCardMedia);}
+window.addEventListener('resize',fitAllCardMedia);
+if(document.fonts)document.fonts.ready.then(fitAllCardMedia);
+
 // ── Build one column's DOM (uses blob URLs from cell.src/cell.audio) ──
 function buildColumnDOM(ci){
   var colEl=document.createElement('div');colEl.className='column';colEl.dataset.index=ci;
@@ -345,9 +451,10 @@ function buildColumnDOM(ci){
   }
 
   track.appendChild(colEl);
+  colEl.querySelectorAll('.card').forEach(fitCardMedia);
   colEl.addEventListener('scroll',function(){
     var ci2=parseInt(colEl.dataset.index);
-    if(ci2===curCol){curRow=Math.round(colEl.scrollTop/window.innerHeight);handleVisibility();}
+    if(ci2===curCol){var first=colEl.querySelector('.card');var h=first.getBoundingClientRect().height;curRow=Math.max(0,Math.min(nRows-1,Math.round((colEl.scrollTop-label.getBoundingClientRect().height)/h)));handleVisibility();}
     resetAllZoom();
   });
 }
@@ -380,7 +487,7 @@ function updateH(){
     resetAllZoom();
     curCol=idx;
     var cols=document.querySelectorAll('.column');
-    if(cols[curCol])cols[curCol].scrollTop=curRow*window.innerHeight;
+    if(cols[curCol]){var first=cols[curCol].querySelector('.card');if(first)cols[curCol].scrollTop=cols[curCol].querySelector('.column-label').getBoundingClientRect().height+curRow*first.getBoundingClientRect().height;}
     handleVisibility();
   }
 }
