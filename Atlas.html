@@ -56,8 +56,8 @@ body{background:#0e0e12;color:#e8e4df;font-family:-apple-system,'Segoe UI',sans-
 <button class="arrow left" id="arrowLeft">‹</button>
 <button class="arrow right" id="arrowRight">›</button>
 <script>
-var colNames=["Tepeguaje","Quebracho","Copal bipinnata","Copal penicillata","Papel dorado","Papel verde","Rock Fig","Strangler Fig","Ceiba","Guaje","Mexican pistache","Cuachalalate","Guanacaste","Myrtle","Chilicote","Cazahuate","Mexican Tree daisy","Huizache","Cojoton","Nopal","Cardón","Encino Roble","Encino Chicharron","Encino Magnolia","Encino Laurina","Mexican Madrona","Nolina","Mague"];
-var colLatin=["Lysiloma acapulcense","Lysiloma divaricatum","","","Bursera simaruba","Bursera fagaroides","Ficus petiolaris","Ficus cotinifolia","Ceiba aesculifolia","Leucaena leucocephala","","Cuachalalate","Enterolobium cyclocarpum","Eugenia capuli","Erythrina flabelliformis","Bursera  pencillata","Montanoa grandiflora","pistacho silvestre","Tabernaemontana donnell-smithii","Opuntia ficus-indica","","Quercus rugosa","Quercus crassifolia","Quercus magnoliifolia","Quercus laurina","Arbutus Xalapensis","Nolina longifolia",""];
+var colNames=["Tepeguaje","Quebracho","Copal bipinnata","Copal penicillata","Papel dorado","Papel verde","Rock Fig","Strangler Fig","Ceiba","Guaje","Mexican pistache","Cuachalalate","Guanacaste","Myrtle","Chilicote","Cazahuate","Mexican Tree daisy","Huizache","Cojoton","Nopal","Cardon","Encino Roble","Encino Chicharron","Encino Magnolia","Encino Laurina","Mexican Madrona","Nolina","Maguey"];
+var colLatin=["Lysiloma acapulcense","Lysiloma divaricatum","Bursera  bipinnata","Bursera  penicillata","Bursera simaruba","Bursera fagaroides","Ficus petiolaris","Ficus cotinifolia","Ceiba aesculifolia","Leucaena leucocephala","pistacho silvestre","Cuachalalate","Enterolobium cyclocarpum","Eugenia capuli","Erythrina flabelliformis","Ipomoea arborescens","Montanoa grandiflora","Vachellia pennatula","Tabernaemontana donnell-smithii","Opuntia ficus-indica","Pachycereus pecten-aboriginum","Quercus rugosa","Quercus crassifolia","Quercus magnoliifolia","Quercus laurina","Arbutus Xalapensis","Nolina longifolia","Agave inaequidens"];
 var rowNames=["tree","leaf","bark","display","germ","note1","note2"];
 var nCols=28,nRows=7;
 var cells=[
@@ -80,21 +80,21 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_bipinnata.tree.jpg","caption":"Copal or bipinnata, is known for its fragrant and aromatic resin. A small to medium-sized tree with smooth, light gray bark and bipinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branches are finely divided. The closely related Bursera penicillata looks very similar overall, with less fine terminal branching, and serrated pinnate leaves."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_bipinnata.leaf.jpg","caption":"Bipinnate leaves (a central stem or rachis with opposite secondary stems).The tiny ovate leaflets are on the secondary stems except at the tip."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_bipinnata.bark.jpg","caption":"smooth light grey bark, often with white or yellowish lichen blotches. Frequently has resin streaks coming from injuries."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_bipinnata.display.jpg","caption":"small yellowish-white flowers"},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_bipinnata.germ.jpg","caption":"small green ovate berries turn reddish with age."},
+    {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_penicillata.tree.jpg","caption":"also known as Copal or Mexican Lavender, known for its fragrance and aromatic resin, with a distinctive scent of anise or licorice,  A small to medium-sized tree with smooth, light gray bark and pinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branch tips are less finely branched than the closely related Bursera bipinnata, which has tiny ovate bipinnate leaves. Otherwise they look very similar."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_penicillata.leaf.jpg","caption":"pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_penicillata.bark.jpg","caption":"smooth, light gray bark, often with white or yellow fungal or lichen blotches."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_penicillata.display.jpg","caption":"tiny white flowers"},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Copal_penicillata.germ.jpg","caption":"Bears ovate fruit with red or orange husks."},
+    {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
@@ -152,12 +152,12 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
+    {"type":"empty","caption":"Mexican pistache is characterized by their glossy green pinnate leaves."},
+    {"type":"empty","caption":"compound pinnate leaf, with 7–15 opposite leaflets, elliptic–oblong."},
+    {"type":"empty","caption":"Dark gray to brown"},
+    {"type":"empty","caption":"Cream white flowers become small red to black drupes (pea-sized) on female trees."},
+    {"type":"na","caption":"n/a"},
+    {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
@@ -197,11 +197,11 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cazahuate.tree.jpg","caption":"also known as Copal or Mexican Lavender, known for its fragrance and aromatic resin, with a distinctive scent of anise or licorice,  A small to medium-sized tree with smooth, light gray bark and pinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branch tips are less finely branched than the closely related Bursera bipinnata, which has tiny ovate bipinnate leaves. Otherwise they look very similar."},
-    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cazahuate.leaf.jpg","caption":"pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long."},
-    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cazahuate.bark.jpg","caption":"smooth, light gray bark, often with white or yellow fungal or lichen blotches."},
-    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cazahuate.display.jpg","caption":"tiny white flowers"},
-    {"type":"empty","caption":"Bears ovate fruit with red or orange husks."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cazahuate.tree.jpg","caption":"Morning Glory Tree in English,  is a fast-growing, semi-succulent tree, characterized by soft stems, white flowers in season, and heart-shaped leaves."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cazahuate.leaf.jpg","caption":"heart shaped, ovate to lanceolate, with fine soft hairs on the underside. They drop after the rainy season."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cazahuate.bark.jpg","caption":"smooth cream colored bark. A woody plant with soft, semi-succulent stems."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cazahuate.display.jpg","caption":""},
+    {"type":"na","caption":"n/a"},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
@@ -215,11 +215,11 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Huizache.tree.jpg","caption":"Mexican pistache is characterized by their glossy green pinnate leaves."},
-    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Huizache.leaf.jpg","caption":"compound pinnate leaf, with 7–15 opposite leaflets, elliptic–oblong."},
-    {"type":"empty","caption":"Dark gray to brown"},
-    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Huizache.display.jpg","caption":"Cream white flowers become small red to black drupes (pea-sized) on female trees."},
-    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Huizache.germ.jpg","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Huizache.tree.jpg","caption":"Huizache -- aka Fern-Leaf Acacia -- is a thorny, small tree or shrub,"},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Huizache.leaf.jpg","caption":"bipinnate, fern-like, finely divided leaves."},
+    {"type":"na","caption":"n/a"},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Huizache.display.jpg","caption":"Small, yellow, spherical clusters (puffballs) appearing in the dry season."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Huizache.germ.jpg","caption":"Legume pods, rich in protein, valuable for wildlife and livestock."},
     {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
@@ -242,12 +242,12 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cardon.tree.jpg","caption":"Cardón is a large candelabra form cactus with many upright columns arising from the base."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Cardon.leaf.jpg","caption":"Bluish-green stems with a waxy look. Numerous ribs (typically ~10–12)."},
     {"type":"empty","caption":""},
     {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
+    {"type":"na","caption":"n/a"},
+    {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ],
   [
@@ -305,12 +305,12 @@ var cells=[
     {"type":"empty","caption":""}
   ],
   [
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
-    {"type":"empty","caption":""},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Maguey.tree.jpg","caption":"Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Maguey.leaf.jpg","caption":"A large, open rosette with long, lanceolate green leaves,"},
+    {"type":"na","caption":"n/a"},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Maguey.display.jpg","caption":"When they flower at the end of their life cycle, they sprout a tall, robust paniculate inflorescence with many rounded, umbel-like flower clusters."},
+    {"type":"photo","url":"https://RonaldHolmes.github.io/AjijicTreeAtlas/Maguey.germ.jpg","caption":"turning yellow to red"},
+    {"type":"na","caption":"n/a"},
     {"type":"empty","caption":""}
   ]
 ];
