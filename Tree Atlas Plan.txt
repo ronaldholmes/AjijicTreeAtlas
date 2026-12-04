@@ -21,7 +21,7 @@ Atlas Name: Atlas // for certain
 // and the order of the names determines the order of the columns
 
 Column: 
-Tepeguaje, Quebracho, Copal bipinnata, Copal penicillata, Papel dorado, Papel verde, Rock Fig, Strangler Fig, Ceiba, Guaje, Mexican pistache, Cuachalalate, Guanacaste, Myrtle, Chilicote, Cazahuate, Mexican Tree daisy, Huizache, Cojoton, Nopal, Cardón, Encino Roble, Encino Chicharron, Encino Magnolia, Encino Laurina, Mexican Madrona, Nolina, Mague,
+Tepeguaje, Quebracho, Copal bipinnata, Copal penicillata, Papel dorado, Papel verde, Rock Fig, Strangler Fig, Ceiba, Guaje, Mexican pistache, Cuachalalate, Guanacaste, Myrtle, Chilicote, Cazahuate, Mexican Tree daisy, Huizache, Cojoton, Nopal, Cardon, Encino Roble, Encino Chicharron, Encino Magnolia, Encino Laurina, Mexican Madrona, Nolina, Maguey,
 
 // The following list declares the row names, 
 // Atlas Builder counts the number of names to determine the number of rows,
@@ -127,7 +127,7 @@ The flowering structure is widely spaced and tree-like.
 germ: turning yellow to red
 note1: n/a
 
-Pistacia Mexicana:
+Mexican pistache:
 subtitle: pistacho silvestre
 tree: Mexican pistache is characterized by their glossy green pinnate leaves. 
 A medium to large tree (5-15m.) Widely dispersed on the hillsides, 
@@ -264,8 +264,8 @@ display: small yellowish-white flowers
 germ: small green ovate berries turn reddish with age.
 note1: n/a
 
-Copal pencillata:
-subtitle: Bursera  pencillata
+Copal penicillata:
+subtitle: Bursera  penicillata
 tree: also known as Copal or Mexican Lavender, known for its fragrance and aromatic resin, with a distinctive scent of anise or licorice,  A small to medium-sized tree with smooth, light gray bark and pinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branch tips are less finely branched than the closely related Bursera bipinnata, which has tiny ovate bipinnate leaves. Otherwise they look very similar.
 leaf: pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long.
 leaf2: pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long.
