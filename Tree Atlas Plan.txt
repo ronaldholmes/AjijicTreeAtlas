@@ -21,7 +21,7 @@ Atlas Name: Atlas // for certain
 // and the order of the names determines the order of the columns
 
 Column: 
-Tepeguaje, Quebracho, Copal bipinnata, Copal penicillata, Papel dorado, Papel verde, Rock Fig, Strangler Fig, Ceiba, Guaje, Mexican pistache, Cuachalalate, Guanacaste, Myrtle, Chilicote, Cazahuate, Mexican Tree daisy, Huizache, Cojoton, Nopal, Cardon, Encino Roble, Encino Chicharron, Encino Magnolia, Encino Laurina, Mexican Madrona, Nolina, Maguey,
+Tepeguaje, Quebracho, Copal bipinnata, Copal penicillata, Papel dorado, Papel verde, Rock Fig, Strangler Fig, Ceiba, Guaje, Mexican pistache, Cuachalalate, Palo dulce, Guanacaste, Myrtle, Chilicote, Cazahuate, Mexican Tree daisy, Sinclaria, Tepame, Huizache, Cojoton, Bocconia, Nopal, Cardon, Encino Roble, Encino Chicharron, Encino Magnolia, Encino Laurina, Mexican Madrona, Nolina, Maguey,
 
 // The following list declares the row names, 
 // Atlas Builder counts the number of names to determine the number of rows,
@@ -51,6 +51,29 @@ tree, leaf, bark, display, germ, note1, note2 // for example
 
 Caption:            // must be right here
 
+Palo dulce:
+subtitle: Eysenhardtia polystachya
+tree: Palo dulce, also known as Mexican kidneywood, is a small tree to 3-9m. A very common widespread species with small pinnate leaves, and a dark distinctive bark.
+leaf: small pinnate leaves
+display: clusters of white flowers, pollinator friendly blooms
+bark: a dark distinctive bark, deeply grooved
+note1: trees commonly seen together in clusters
+
+Sinclairia:
+subtitle: Sinclairia Glabra
+tree: Sinclairia Glabra is a densely branching small tree to 10 meters. It's bright orange terminal blossoms compliment the white Tree Daisies in a showy display, primarily in the valley bottoms at lower elevations, during October-November.
+leaf: Leaves are broad, ovate, with a smooth margin and a pale, almost whitish underside. Three prominent veins curve to the tip (arcuate). The leaves are in groups of three at a node (ternately arranged).
+display: Dense terminal clusters are composed of numerous small orange flower heads. Each flower head is composed of 8 tiny tubular, bell shaped florets with five-lobes and a long protruding stigma that forks at the tip.
+germ: Seeds -  as the flower clusters mature they turn to a whitish hue, composed of numerous white hair-like pappus. Attached to the bottom of the pappus is a tiny seed (achene) shaped like a miniature dandelion seed. 
+bark: the bark is brown and rough textured on mature trunks. The younger stems are tan color, smoother textured, with circular rings.
+
+Bocconia:
+subtitle: Bocconia arborea
+tree: Small tree to 8 m, with green deeply lobed leaves. Highly variable in form. 
+leaf: deeply lobed
+germ: bluish grey seeds, often in large clusters
+bark: brown fibrous and vertically or spirally grooved
+
 Cardon:
 subtitle: Pachycereus pecten-aboriginum
 tree: Cardón is a large candelabra form cactus with many upright columns arising from the base. 
@@ -66,7 +89,8 @@ leaf: Palmately compound leathery leaves with about seven leaflets.
 bark: Gray to brown with whitish or yellow fungal patches, covered in conical thorns especially in young trees.
 display: Large flowers, white to pale pink, with five petals, blooming in spring and collapsing by day.
 germ: A large, football-shaped capsule that splits open to reveal seeds embedded in a soft, white, silky fiber (kapok).
-note1: n/a
+note1: white silky fibrous seeds called kapok.
+note2: ceiba tree in leaf
 
 Chilicote:
 subtitle: Erythrina flabelliformis
@@ -75,7 +99,7 @@ leaf: trifoliate - groups of three leaflets, stiff and leathery, generally broad
 bark: fairly smooth, mottled pink, with greenish patches. The bark coloration is a very distinctive feature.
 display: bright scarlet, about 4 cm long, very distinctive.
 germ: Pods and Seeds: brown, tapered toward both ends, 15cm long. Splitting open when ripe to show oval scarlet-red seeds up to 1.5 cm across, seeds are poisonous.
-note1: n/a
+note1: chilicote tree in leaf
 
 Cojoton:
 subtitle: Tabernaemontana donnell-smithii
@@ -93,7 +117,7 @@ leaf: Bipinnate, feathery appearance
 bark: greyish white, radial circular rings, cork like texture.
 display: white, round
 germ: Seed pods: long narrow pods 15- 20 cm, green becoming brown to redish hue, usually abundant. The pods have edible seeds, and some locals harvest them when they start to mature in December and January.
-note1: n/a
+note1: Guaje tree in flower
 
 Guanacaste:
 subtitle: Enterolobium cyclocarpum
@@ -104,28 +128,33 @@ display: Small, white flowers grouped in round heads.
 germ: Large, woody, ear-shaped pods that are dark brown containing large, flat seeds. A distinctive feature unlike the seed pods on other similar trees.
 note1: n/a
 
-Huizache:
+Tepame:
 subtitle: Vachellia pennatula
-tree:  Huizache -- aka Fern-Leaf Acacia -- is a thorny, small tree or shrub, 
-with a spreading crown, growing 3-10 meters tall.
+tree:  Tepame or Fern-Leaf Acacia -- is a thorny, small tree or shrub, 
+with a spreading crown, growing 3-8 meters tall.
 leaf: bipinnate, fern-like, finely divided leaves.
-bark: n/a
+bark: dark grey-brown bark on mature trunks with thorns
 display: Small, yellow, spherical clusters (puffballs) appearing in the dry season.
 germ: Legume pods, rich in protein, valuable for wildlife and livestock.
 note1: n/a
 
+Huizache:
+subtitle: Vachellia farnesiana
+tree: A small shrub to 2-3 meters high, with long white thorns, bipinnate leaves, and round yellow flowers
+leaf: small bipinnate leaves
+display: yellow round flowers
+bark: gey-brown bark with white specs, and long white thorns
+
 Maguey:
 subtitle: Agave inaequidens
 tree: Maguey is a very large form of agave found in the oak forest zone at 1800–2500 m on the skyridge. 
-
 leaf: A large, open rosette with long, lanceolate green leaves,
 prominent marginal teeth and a strong terminal spine.
 bark: n/a
 display: When they flower at the end of their life cycle, they sprout a tall, robust paniculate inflorescence with many rounded, umbel-like flower clusters. 
-The yellow flowers have long stamens and a thick green to reddish peduncle.
 The flowering structure is widely spaced and tree-like.
 germ: turning yellow to red
-note1: n/a
+note1: The yellow flowers have long stamens and a thick green to reddish peduncle.
 
 Mexican pistache:
 subtitle: pistacho silvestre
@@ -141,8 +170,8 @@ providing welcome shade in hot weather.
 The crushed leaves have a resinous smell.
 bark: Dark gray to brown
 display: Cream white flowers become small red to black drupes (pea-sized) on female trees. 
-germ: n/a
-note1: n/a
+germ: small green seeds, turning red
+note1: closeup of the pinnate leaf
 
 Myrtle:
 subtitle: Eugenia capuli
@@ -155,16 +184,12 @@ note1: n/a
 
 Nolina:
 subtitle: Nolina longifolia
-tree: Nolina -- aka Bear grass -- is an unusual tree-like plant 3 - 5m tall,  
-found in the oak forest zone on or near the skyridge at 2000+m. 
-It has a clear trunk, dark fissured bark, with a dense “skirt” of long, narrow, 
-flexible green leaves mixed with brown dead leaves, 
-that form a large terminal rosette.
-leaf: n/a
-bark: n/a
+tree: Nolina -- aka Bear grass -- is an unusual tree-like plant 3 - 5m tall, found in the oak forest zone on or near the skyridge at 2000+m. It has a clear trunk, dark fissured bark, with a dense “skirt” of long, narrow, leaves that form a large terminal rosette.
+leaf: flexible green leaves mixed with brown dead leaves
+bark: grey-brown, deeply grooved woody bark
 display: When they are in bloom they have tall, light brown, 
 narrow inflorescences rising well above the crown. 
-It's not a tree, but an asparagus!
+It's not a tree, but part of the asparagus family
 germ: n/a
 note1: n/a
 
@@ -174,7 +199,7 @@ tree: Nopal -- aka prickly pear -- is the most common wild tree-forming nopal ca
 leaf: Medium-sized, oval to obovate cladodes, the spiny paddle-like, thick and succulent leaves of the plant. With the spines removed it is commonly used in mexican cuisine.
 bark: n/a
 display: Nopal with abundant red flowers in March.
-germ: n/a
+germ: red fruits called tuna, that are edible
 note1: n/a
 
 Papel dorado:
@@ -184,8 +209,8 @@ leaf: leaves are spirally arranged and pinnately compound with 7-11 leaflets. Le
 bark: strongly exfoliating coppery-reddish brown peeling bark. Freshly exposed bark is smooth, green to olive. Often locally called Papel due to the peeling bark.
 bark2: strongly exfoliating coppery-reddish brown peeling bark. Freshly exposed bark is smooth, green to olive. Often locally called Papel due to the peeling bark.
 display: Small, creamy-white to pale green
-germ: n/a
-note1: n/a
+germ: small green fruits
+note1: tree in leaf in the rainy season
 
 Quebracho:
 subtitle: Lysiloma divaricatum
@@ -220,7 +245,7 @@ subtitle: Ficus petiolaris
 tree: The Rock Fig, locally Amate or Tescalame, has a distinctive cream colored trunk. A large tree to 30m, with distinctive heart shaped leaves. The Nahuatl word, Tescalame, ‘tescal’ is rock and ‘amate' is paper made from the bark.
 leaf: large, leathery, heart-shaped (cordate) leaves, dark green with pinkish-white veins and tufts of white hairs on the underside.
 bark: smooth and cream colored, wiith roots often spreading over rock surfaces
-display: n/a
+display: the flowers of figs are inside the fig and fertized by small specialist wasps
 germ: Produces small, greenish figs, turning reddish with age. Like many figs, it produces a sap (ficusin) that can cause skin irritation or swelling if ingested.
 note1: The Rock Fig often grows on rocky cliffs, with roots spreading over rock faces to find moisture.
 note2: large muscular branches, forming a spreading crown on older trees.
@@ -230,10 +255,10 @@ subtitle: Ficus cotinifolia
 tree: Locally Nacapul or Alamo, a tree with glossy leathery leaves, a robust trunk, large tree to 30 m. It starts as an epiphyte, sending roots down to envelop and constrict its host tree. 
 leaf: elliptic to obovate, thick and leathery, smooth margins, rounded to slightly pointed tips, with a strong yellowish midrib with fine lateral veins.
 bark: smooth , gray-brown bark
-display: n/a
+display: the flowers of figs are inside the fig and fertized by small specialist wasps
 germ: small green figs along the stems turning reddish when ripe.
 note1: Often with exposed roots covering rocks or other trees - hence its common name, strangler fig.
-note2: It starts as an epiphyte, sending roots down to envelop and constrict its host tree. In this photo a Tepeguaje is getting enveloped by a strangler fig, which will eventually overcome the Tepeguaje.
+note2: In this photo a Tepeguaje is getting enveloped by a strangler fig, which will eventually overcome the Tepeguaje. It starts as an epiphyte, sending roots down to envelop and constrict its host tree. 
 
 Tepeguaje:
 subtitle: Lysiloma acapulcense
@@ -243,6 +268,7 @@ bark: Bark
 display: Small, whitish, in fluffy clusters
 germ: Flat seed pods typical of legumes
 note1: big muscular limbs, forming a large spreading crown in older trees.
+note2: Tepeguaje wood used to make a bench near the Guadalupe shrine
 
 Cazahuate:
 subtitle: Ipomoea arborescens
@@ -250,19 +276,18 @@ tree: Morning Glory Tree in English,  is a fast-growing, semi-succulent tree, ch
 leaf: heart shaped, ovate to lanceolate, with fine soft hairs on the underside. They drop after the rainy season.
 display: Large (1.6 to 2.6 inches), five-petaled, and typically white, often with a darker throat. Flowers from November to March, mostly after the leaves have fallen. A major nectar source for lesser long-nosed bats and hummingbirds.
 bark: smooth cream colored bark. A woody plant with soft, semi-succulent stems.
-display: n/a
 germ: n/a
 note1: n/a
 
 Copal bipinnata:
 subtitle: Bursera  bipinnata
-tree: Copal or bipinnata, is known for its fragrant and aromatic resin. A small to medium-sized tree with smooth, light gray bark and bipinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branches are finely divided. The closely related Bursera penicillata looks very similar overall, with less fine terminal branching, and serrated pinnate leaves.
+tree: Copal bipinnata, is known for its fragrant and aromatic resin. A small to medium-sized tree with smooth, light gray bark and bipinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branches are finely divided. The closely related Bursera penicillata looks very similar overall, with less fine terminal branching, and serrated pinnate leaves.
 leaf: Bipinnate leaves (a central stem or rachis with opposite secondary stems).The tiny ovate leaflets are on the secondary stems except at the tip.
 bark: smooth light grey bark, often with white or yellowish lichen blotches. Frequently has resin streaks coming from injuries.
 bark2: smooth light grey bark, often with white or yellowish lichen blotches. Frequently has resin streaks coming from injuries.
 display: small yellowish-white flowers
 germ: small green ovate berries turn reddish with age.
-note1: n/a
+note1: tree in leaf in the rainy season
 
 Copal penicillata:
 subtitle: Bursera  penicillata
@@ -272,7 +297,7 @@ leaf2: pinnately compound, with a serrated edge, with 7-9 leaflets ~3-5 cm long.
 bark: smooth, light gray bark, often with white or yellow fungal or lichen blotches.
 display: tiny white flowers
 germ: Bears ovate fruit with red or orange husks.
-note1: n/a
+note1: tree in leaf in the rainy season
 
 Cuachalalate:
 subtitle: Cuachalalate
@@ -297,7 +322,7 @@ Mexican tree daisy:
 subtitle: Montanoa grandiflora
 tree: A tall shrub to 5 m, with beautiful large flower clusters from October through November.
 leaf: large, dark green, deeply lobed
-bark: n/a
+bark: smooth pitted bark
 display: white petals, with orange yellow centers.
 germ: green when young, turning brown when older
 note1: n/a
@@ -309,18 +334,18 @@ leaf: pinnate, opposite, drought deciduous; 5-11 broadly lanceolate,  toothed or
 bark: Tight and smooth, gold to brown and peeling to reveal gray-green. Often locally called Papel due to the peeling bark.
 display: n/a
 germ: Gray-brown, 1/3 inch long, splitting open at maturity.
-note1: n/a
+note1: tree in leaf 
 
 Encino chicharron:
 subtitle: Quercus crassifolia
 tree: Encino chicharron is a midsized oak to 15m, but occasionally to 25 m. With a gnarled, spreading canopy in open oak woodland. One of the dominant oaks between 1800–2500 m, especially on rocky slopes.
 leaf: Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib.
 leaf2: Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib.
-bark: n/a
-display: n/a
-germ: 
+bark: dark grey to blakish bark, thick, tough and deeply fissured
+display: yellow-green flower clusters
+germ: medium sized acorns
 germ2: 
-note1: n/a
+note1:tree in flower
 
 Encino laurina:
 subtitle: Quercus laurina
