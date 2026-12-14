@@ -56,6 +56,7 @@ subtitle: Eysenhardtia polystachya
 tree: Palo dulce, also known as Mexican kidneywood, is a small tree to 3-9m. A very common widespread species with small pinnate leaves, and a dark distinctive bark.
 leaf: small pinnate leaves
 display: clusters of white flowers, pollinator friendly blooms
+germ: small brown seed heads
 bark: a dark distinctive bark, deeply grooved
 note1: trees commonly seen together in clusters
 
