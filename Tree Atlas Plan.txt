@@ -21,7 +21,7 @@ Atlas Name: Atlas // for certain
 // and the order of the names determines the order of the columns
 
 Column: 
-Tepeguaje, Quebracho, Copal bipinnata, Copal penicillata, Papel dorado, Papel verde, Rock Fig, Strangler Fig, Ceiba, Guaje, Mexican pistache, Cuachalalate, Palo dulce, Guanacaste, Myrtle, Chilicote, Cazahuate, Mexican Tree daisy, Sinclaria, Tepame, Huizache, Cojoton, Bocconia, Nopal, Cardon, Encino Roble, Encino Chicharron, Encino Magnolia, Encino Laurina, Mexican Madrona, Nolina, Maguey,
+Tepeguaje, Quebracho, Copal bipinnata, Copal penicillata, Papel dorado, Papel verde, Rock Fig, Strangler Fig, Ceiba, Guaje, Mexican pistache, Cuachalalate, Palo dulce, Guanacaste, Myrtle, Chilicote, Cazahuate, Mexican Tree daisy, Sinclairia, Tepame, Huizache, Cojoton, Bocconia, Nopal, Cardon, Encino Roble, Encino Chicharron, Encino Magnolia, Encino Laurina, Mexican Madrona, Nolina, Maguey,
 
 // The following list declares the row names, 
 // Atlas Builder counts the number of names to determine the number of rows,
@@ -197,7 +197,7 @@ Nopal:
 subtitle: Opuntia ficus-indica
 tree: Nopal -- aka prickly pear -- is the most common wild tree-forming nopal cactus, to 7 m tall, found at elevations 1600–2400 m. It has an arborescent, tree-like form with a single woody trunk and spreading crown.
 leaf: Medium-sized, oval to obovate cladodes, the spiny paddle-like, thick and succulent leaves of the plant. With the spines removed it is commonly used in mexican cuisine.
-bark: n/a
+bark: dark grey brown bark with small clusters of thorns.
 display: Nopal with abundant red flowers in March.
 germ: red fruits called tuna, that are edible
 note1: n/a
@@ -268,7 +268,7 @@ bark: Bark
 display: Small, whitish, in fluffy clusters
 germ: Flat seed pods typical of legumes
 note1: big muscular limbs, forming a large spreading crown in older trees.
-note2: Tepeguaje wood used to make a bench near the Guadalupe shrine
+note2: Tepeguaje wood used to make a bench near the GuaPalo Ddalupe shrine
 
 Cazahuate:
 subtitle: Ipomoea arborescens
