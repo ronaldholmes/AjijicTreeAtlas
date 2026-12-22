@@ -62,7 +62,7 @@ note1: trees commonly seen together in clusters
 
 Sinclairia:
 subtitle: Sinclairia Glabra
-tree: Sinclairia Glabra is a densely branching small tree to 10 meters. It's bright orange terminal blossoms compliment the white Tree Daisies in a showy display, primarily in the valley bottoms at lower elevations, during October-November.
+tree: Sinclairia Glabra is a densely branching small tree to 10 meters with bright orange terminal blossoms during October-November. Found primarily in the valley bottoms at lower elevations.
 leaf: Leaves are broad, ovate, with a smooth margin and a pale, almost whitish underside. Three prominent veins curve to the tip (arcuate). The leaves are in groups of three at a node (ternately arranged).
 display: Dense terminal clusters are composed of numerous small orange flower heads. Each flower head is composed of 8 tiny tubular, bell shaped florets with five-lobes and a long protruding stigma that forks at the tip.
 germ: as the flower clusters mature they turn to a whitish hue, composed of numerous white hair-like pappus. Attached to the bottom of the pappus is a tiny seed (achene) shaped like a miniature dandelion seed. 
@@ -105,7 +105,7 @@ note1: chilicote tree in leaf
 
 Cojoton:
 subtitle: Tabernaemontana donnell-smithii
-tree: Cojoton is commonly known as the horse balls tree, referencing the egg shaped pods it produces. In Spanish, it is called huevos de caballo, cojones de burro, or cojotón. It grows to 20m.
+tree: Cojoton is commonly known as the horse balls tree, referencing the egg shaped pods it produces. In Spanish, huevos de caballo, cojones de burro, or cojotón. It grows to 20m.
 leaf: broad ovate leaves with an extended pointed tip, and pinnate parallel veins to the leaf margins.
 bark: smooth brown bark
 display: n/a
@@ -123,7 +123,7 @@ note1: Guaje tree in flower
 
 Guanacaste:
 subtitle: Enterolobium cyclocarpum
-tree: Guanacaste is a medium to large tree, growing to 25–30 m tall. The crown is broad and widely spreading, often with a spherical crown. Common at lower elevations. It has distinctive, curiously shaped seedpods.
+tree: Guanacaste is a medium to large tree, growing to 25–30 m tall. The crown is broad and widely spreading. Common at lower elevations. It has distinctive, curiously shaped seedpods.
 leaf: bipinnate compound, 15–40 cm long and 17 cm broad. Foliage is slightly yellowish green. Starts to shed leaves in December, at the start of the dry season.
 bark: light gray to brown, with prominent dark reddish-brown vertical fissures.
 display: Small, white flowers grouped in round heads.
@@ -161,7 +161,7 @@ note1: The yellow flowers have long stamens and a thick green to reddish peduncl
 
 Mexican pistache:
 subtitle: pistacho silvestre
-tree: Mexican pistache is characterized by their glossy green pinnate leaves. A medium to large tree (5-15m.) Widely dispersed on the hillsides, with many on the lower slopes of the Tempisque Horse trail. Unfortunately they do not produce edible pistachos.
+tree: Mexican pistache is a medium to large tree (5-15m.) Widely dispersed on the hillsides, with many on the lower slopes of the Tempisque Horse trail. Unfortunately they do not produce edible pistachos.
 leaf: glossy green compound pinnate leaves, with 7–15 opposite oblong leaflets, slightly leathery. Rachis reddish to tan. Often growing fan-like from the branch tips. 
 bark: Dark gray to brown
 display: Cream white flowers become small red to black drupes (pea-sized) on female trees. 
@@ -179,13 +179,11 @@ note1: n/a
 
 Nolina:
 subtitle: Nolina longifolia
-tree: Nolina is an unusual tree-like plant 3 - 5m tall, found in the oak forest zone on or near the skyridge at 2000+m. It has a clear trunk, dark fissured bark, with a dense “skirt” of long, narrow, leaves that form a large terminal rosette.
+tree: Nolina is an unusual tree-like plant 3-5m tall, found in the oak forest zone on or near the skyridge. It has a clear trunk, dark fissured bark, with a dense “skirt” of long narrow leaves.
 leaf: flexible green leaves mixed with brown dead leaves
 bark: grey-brown, deeply grooved woody bark
-display: When they are in bloom they have tall, light brown, 
-narrow inflorescences rising well above the crown. 
-It's not a tree, but part of the asparagus family
-germ: closeup of the terminal clusters
+display: When they bloom they have tall, light brown,  inflorescences.
+germ: closeup of the terminal clusters. It's not a tree, but part of the asparagus family
 note1: n/a
 
 Nopal:
@@ -208,7 +206,7 @@ note1: tree in leaf in the rainy season
 
 Quebracho:
 subtitle: Lysiloma divaricatum
-tree: Typically a small to medium-sized tree up to 15m. A much smaller tree than the related species Tepeguaje. Widely dispersed locally at lower elevations, with many near the Capilla junction.
+tree: A small to medium-sized tree up to 15m, much smaller than the related species Tepeguaje. Widely dispersed locally at lower elevations, with many near the Capilla junction.
 leaf: Bipinnate, many small leaflets (usually 10–30+ per pinna)
 bark: Gray to brown, slightly fissured with age. Younger bark is smoother. The related Tepeguaje has much coarser fissured dark brown bark.
 display: Creamy-white, puffball-like clusters
@@ -227,7 +225,7 @@ note1: n/a
 
 Encino Magnolia:
 subtitle: Quercus magnoliifolia
-tree: Encino magnoliifolia is an oak species characterized by its very large leaves 20 to 30 cm (12 in) long. A tall tree to 20 m. Found in the oak forests at higher elevations, and most common in the Hidden Valley area.
+tree: Encino magnoliifolia is an oak species characterized by its very large leaves 20 to 30 cm (12 in) long. A tall tree to 20 m. Found at higher elevations, and most common in the Hidden Valley.
 leaf: Largest leaves of any local oak species, up to 30 cm (12 in) long. Thick, green and leathery, widely egg-shaped, shallowly lobed, green on the top but covered with yellowish hairs under. Venation shows a strong midrib with evenly spaced secondary veins.
 bark: Rough, deeply fissured bark
 display: n/a
@@ -236,7 +234,7 @@ note1: n/a
 
 Rock Fig:
 subtitle: Ficus petiolaris
-tree: The Rock Fig is a large tree to 30m, with cream colored trunk and distinctive heart shaped leaves. The Nahuatl word, Tescalame, refers to paper made from the bark used in the ancient codices.
+tree: The Rock Fig is a large tree to 30m, with cream colored trunk and heart shaped leaves. The Nahuatl word, Tescalame, refers to paper made from the bark used in the ancient codices.
 leaf: large, leathery, heart-shaped (cordate) leaves, dark green with pinkish-white veins and tufts of white hairs on the underside.
 bark: smooth and cream colored, wiith roots often spreading over rock surfaces
 display: the flowers of figs are inside the fig and fertized by small specialist wasps
@@ -246,7 +244,7 @@ note2: large muscular branches, forming a spreading crown on older trees.
 
 Strangler Fig:
 subtitle: Ficus cotinifolia
-tree:  large tree to 30 m. with glossy leathery leaves, a robust trunk. The roots and trunk can envelop other trees, rocks, and even abandoned structures. 
+tree: A large tree to 30 m. with glossy leathery leaves, a robust trunk. The roots and trunk can envelop other trees, rocks, and even abandoned structures. 
 leaf: elliptic to obovate, thick and leathery, smooth margins, rounded to slightly pointed tips, with a strong yellowish midrib with fine lateral veins.
 bark: smooth, gray-brown bark
 display: the flowers of figs are inside the fig and fertized by small specialist wasps
@@ -275,7 +273,7 @@ note1: n/a
 
 Copal bipinnata:
 subtitle: Bursera  bipinnata
-tree:  A small to medium-sized tree with smooth, light gray bark and bipinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branches are finely divided. 
+tree:  A small to medium-sized tree with light gray bark and bipinnate leaves. Often branching, crooked, and leaning out for better sun exposure. The terminal branches are finely divided. 
 leaf: Bipinnate leaves (a central stem or rachis with opposite secondary stems).The tiny ovate leaflets are on the secondary stems except at the tip.
 bark: smooth light grey bark, often with white or yellowish lichen blotches. Frequently has resin streaks coming from injuries. The resin is aromatic and used as incence.
 display: small yellowish-white flowers
@@ -302,7 +300,7 @@ note1: closeup of the pinnate leaf
 
 Mexican Madrona:
 subtitle: Arbutus Xalapensis
-tree: Madroño Mexicano is found in the oak forests at higher elevations from ~2000–2500 m. Tree height is 5- 25 m. The red peeling bark is characteristic. They intermix, in small numbers, with the oak trees on the ridgetop.
+tree: Madroño Mexicano is found in the oak forests at higher elevations. Tree height is 5- 25 m. The red peeling bark is characteristic. They intermix with the oak trees on the ridgetop.
 leaf: Evergreen, leathery leaves that are dark green on top and paler underneath, with reddish petioles.
 bark: peeling red outer bark revealing cinnamon- to brick-red inner bark.
 display: pendent urn-shaped, creamy-white flowers in branched panicles.
