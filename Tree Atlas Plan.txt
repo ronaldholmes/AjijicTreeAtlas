@@ -21,7 +21,7 @@ Atlas Name: Atlas // for certain
 // and the order of the names determines the order of the columns
 
 Column: 
-Tepeguaje, Quebracho, Copal bipinnata, Copal penicillata, Papel dorado, Papel verde, Rock Fig, Strangler Fig, Ceiba, Guaje, Mexican pistache, Cuachalalate, Palo dulce, Guanacaste, Myrtle, Chilicote, Cazahuate, Mexican Tree daisy, Sinclairia, Tepame, Huizache, Cojoton, Bocconia, Nopal, Cardon, Encino Roble, Encino Chicharron, Encino Magnolia, Encino Laurina, Mexican Madrona, Nolina, Maguey,
+Tepeguaje, Quebracho, Copal bipinnata, Copal penicillata, Papel dorado, Papel verde, Rock Fig, Strangler Fig, Ceiba, Guaje, Mexican pistache, Cuachalalate, Palo dulce, Guanacaste, Myrtle, Chilicote, Cazahuate, Mexican Tree daisy, Sinclairia, Tepame, Huizache, Cojoton, Chicalote, Nopal, Cardon, Encino Roble, Encino Chicharron, Encino Magnolia, Encino Laurina, Mexican Madrona, Nolina, Maguey,
 
 // The following list declares the row names, 
 // Atlas Builder counts the number of names to determine the number of rows,
@@ -68,10 +68,10 @@ display: Dense terminal clusters are composed of numerous small orange flower he
 germ: as the flower clusters mature they turn to a whitish hue, composed of numerous white hair-like pappus. Attached to the bottom of the pappus is a tiny seed (achene) shaped like a miniature dandelion seed. 
 bark: the bark is brown and rough textured on mature trunks. The younger stems are tan color, smoother textured, with circular rings.
 
-Bocconia:
+Chicalote:
 subtitle: Bocconia arborea
-tree: Small tree to 13 m, with green deeply lobed leaves. Mostly smaller trees but occasionally larger trees. Highly variable in form. 
-leaf: deeply lobed
+tree: Small tree to 13 m. Most often a small tree but occasionally large trees, found primarily in valley bottom sites. 
+leaf: deeply lobed leaves are characteristic
 germ: bluish grey seeds, often in large clusters
 bark: brown fibrous and vertically or spirally grooved on younger trees
 note1: deeply furrowed bark on older trees
@@ -117,7 +117,7 @@ subtitle: Leucaena leucocephala
 tree: Guaje is a medium sized, fast-growing tree, 3–20 m. Widely dispersed and abundant at the lower elevations on the hillsides. Common names include guaje, white leadtree, river tamarind
 leaf: Bipinnate, feathery appearance
 bark: charcteristic greyish white bark, with circular rings, and a cork like texture.
-display: white, round
+display: white, round flowers
 germ: Seed pods: long narrow pods 15- 20 cm, green becoming brown to redish hue, usually abundant. The pods have edible seeds, and some locals harvest them when they start to mature in December and January.
 note1: Guaje tree in flower
 
@@ -195,20 +195,20 @@ leaf: Medium-sized, oval to obovate cladodes, the spiny paddle-like, thick and s
 bark: dark grey brown bark with small clusters of thorns.
 display: Nopal with abundant red flowers in March.
 germ: red fruits called tuna, that are edible
-note1: n/a
+note1: tuna are green before ripening 
 
 Papel dorado:
 subtitle: Bursera simaruba
 tree: Papel dorado, or Papelito, is a large spreading tree with multi-stemmed, twisting trunks, 10-30 m. The copper-red peeling bark is characteristic. Widely dispersed at lower elevations, with many in the upper Tempisque canyon on the East slope. 
 leaf: leaves are spirally arranged and pinnately compound with 7-11 leaflets. Leafless or semi-leafless in the dry season
 bark: strongly exfoliating coppery-reddish brown peeling bark. Freshly exposed bark is smooth, green to olive.
-display: Small, creamy-white to pale green flowers
+display: Small cream-white flowers
 germ: small green fruits
 note1: tree in leaf in the rainy season
 
 Quebracho:
 subtitle: Lysiloma divaricatum
-tree: Typically a small to medium-sized tree, densely branched, with an open spreading crown up to 15m. A much smaller tree than the related species Tepeguaje. Widely dispersed locally at lower elevations, with many near the Capilla junction.
+tree: Typically a small to medium-sized tree up to 15m. A much smaller tree than the related species Tepeguaje. Widely dispersed locally at lower elevations, with many near the Capilla junction.
 leaf: Bipinnate, many small leaflets (usually 10–30+ per pinna)
 bark: Gray to brown, slightly fissured with age. Younger bark is smoother. The related Tepeguaje has much coarser fissured dark brown bark.
 display: Creamy-white, puffball-like clusters
@@ -292,20 +292,19 @@ germ: Bears ovate fruit with red or orange husks.
 note1: tree in leaf in the rainy season
 
 Cuachalalate:
-subtitle: Cuachalalate
-tree: Cuachalalate is a medium to large tree, often with a sturdy trunk and distinctive thick blocky bark. They are plentiful between Turtle Pond and Levi Ridge on the Copal Chino route.
+subtitle: Amphipterygium adstringens
+tree: Cuachalalate is a medium to large tree, often with a sturdy trunk and distinctive thick blocky bark. They are plentiful on the Copal Chino route.
 leaf: pinnate, with many small, opposite oval leaflets
 bark: Very distinctive thick, corky, blocky bark with deep fissures, this and the pinnate leaves are the most prominent field characters.
-display: n/a
-germ: n/a
-note1: n/a
+display: tiny yellow flowers
+germ: small brown seedpods
+note1: closeup of the pinnate leaf
 
 Mexican Madrona:
 subtitle: Arbutus Xalapensis
 tree: Madroño Mexicano is found in the oak forests at higher elevations from ~2000–2500 m. Tree height is 5- 25 m. The red peeling bark is characteristic. They intermix, in small numbers, with the oak trees on the ridgetop.
 leaf: Evergreen, leathery leaves that are dark green on top and paler underneath, with reddish petioles.
 bark: peeling red outer bark revealing cinnamon- to brick-red inner bark.
-bark2: peeling red outer bark revealing cinnamon- to brick-red inner bark.
 display: pendent urn-shaped, creamy-white flowers in branched panicles.
 germ: Bright red or orange berries
 note1: n/a
@@ -313,7 +312,7 @@ note1: n/a
 Mexican tree daisy:
 subtitle: Montanoa grandiflora
 tree: A tall shrub to 5 m, with beautiful large flower clusters from October through November.
-leaf: large, dark green, deeply lobed
+leaf: large, dark green, deeply lobed leaves
 bark: smooth pitted bark
 display: white petals, with orange yellow centers.
 germ: green when young, turning brown when older
@@ -332,7 +331,6 @@ Encino chicharron:
 subtitle: Quercus crassifolia
 tree: Encino chicharron is a midsized oak to 15m, but occasionally to 25 m. With a gnarled, spreading canopy in open oak woodland. One of the dominant oaks between 1800–2500 m, especially on rocky slopes.
 leaf: Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib.
-leaf2: Broad, leathery, glossy dark green on top, with a dense layer of pale brown hairs underneath, Older leaves are a lighter mottled green. Some leaves slightly curved or folded along the midrib.
 bark: dark grey to blakish bark, thick, tough and deeply fissured
 display: yellow-green flower clusters
 germ: medium sized acorns
